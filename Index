@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>π-ter | Playeras, llaveros y accesorios con identidad.</title>
+<meta name="description" content="Descubre π-ter, una marca inspirada en la educación, la fe y las personas que dejan huella. Playeras, llaveros, stickers y colecciones con identidad.">
+<meta property="og:title" content="π-ter | Playeras, llaveros y accesorios con identidad.">
+<meta property="og:description" content="Una marca inspirada en la educación, la fe y las personas que dejan huella.">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFC400'/%3E%3Ctext x='32' y='47' font-size='44' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23101010'%3Eπ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--y:#FFC400;--b:#0056C9;--k:#101010;--w:#fff;--g:#F5F5F2;--bg:#fff;--fg:#101010;--mut:#5b5b56;--line:#dcdcd4;--dark:#101010;--onDark:#fff;--link:#0056C9}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101010;--fg:#F5F5F2;--mut:#a9a9a0;--line:#2e2e2a;--g:#1a1a18;--dark:#000;--link:#6aa6ff}}
+:root[data-theme="dark"]{--bg:#101010;--fg:#F5F5F2;--mut:#a9a9a0;--line:#2e2e2a;--g:#1a1a18;--dark:#000;--link:#6aa6ff}
+*{box-sizing:border-box;margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.d{font-family:'Space Grotesk',system-ui,sans-serif;line-height:1.02;letter-spacing:-.03em;font-weight:700}
+a{color:inherit}img{max-width:100%;display:block}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+:root[data-theme="dark"] :focus-visible,.dk :focus-visible{outline-color:var(--y)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.sec{padding:80px 0}
+.dk{background:var(--dark);color:#fff;--mut:#b5b5ac;--line:#333}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border:2px solid var(--fg);background:var(--fg);color:var(--bg);font:600 15px Inter;cursor:pointer;text-decoration:none;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translate(-3px,-3px);box-shadow:3px 3px 0 var(--y)}
+.btn.y{background:var(--y);border-color:var(--y);color:#101010}
+.btn.o{background:transparent;color:var(--fg)}.dk .btn.o{color:#fff;border-color:#fff}
+.btn[disabled]{opacity:.5;cursor:not-allowed;transform:none;box-shadow:none}
+nav.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font:700 24px 'Space Grotesk';letter-spacing:-.04em}
+.logo img{height:46px;width:auto}.lg-d{display:none}@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .lg-l{display:none}:root:not([data-theme="light"]) .lg-d{display:block}}:root[data-theme="dark"] .lg-l{display:none}:root[data-theme="dark"] .lg-d{display:block}
+.links{display:flex;gap:22px;margin-left:auto}.links a{text-decoration:none;font-weight:500;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+.links a:hover,.links a[aria-current]{border-color:var(--y)}
+.ib{background:none;border:0;color:inherit;cursor:pointer;min-width:44px;min-height:44px;display:grid;place-items:center;font-size:20px;position:relative}
+.badge{position:absolute;top:4px;right:2px;background:var(--y);color:#101010;font:700 11px Inter;border-radius:10px;min-width:18px;height:18px;display:grid;place-items:center}
+#burger{display:none}
+@media(max-width:840px){#burger{display:grid}.links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);flex-direction:column;padding:12px 20px 20px;border-bottom:1px solid var(--line);gap:4px;margin:0}.links.open{display:flex}.links a{padding:12px 0;font-size:18px}.nav-end{margin-left:auto}}
+.nav-end{display:flex;align-items:center}
+@media(min-width:841px){.nav-end{margin-left:0}}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:56px 0 72px}
+.hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.hero h1{font-size:clamp(3rem,9.5vw,8rem)}
+.hero h1 span{display:block}.hero h1 .ind{margin-left:clamp(0px,6vw,90px)}
+.hero p.lead{max-width:44ch;font-size:19px;margin:24px 0 28px;color:var(--mut)}
+.digits{font:500 13px 'Space Grotesk';letter-spacing:.35em;color:var(--mut);white-space:nowrap;overflow:hidden;margin-top:36px;border-top:1px solid var(--line);padding-top:10px}
+.pi-big{position:absolute;right:-2vw;top:-4vw;font:700 clamp(14rem,34vw,32rem)/1 'Space Grotesk';color:var(--y);opacity:.9;z-index:-1;user-select:none}
+@media(max-width:840px){.hero .grid{grid-template-columns:1fr}.pi-big{opacity:.35}}
+.ph{aspect-ratio:4/5;background:var(--g);display:grid;place-items:center;text-align:center;color:var(--mut);font-size:13px;position:relative;overflow:hidden;border:1px dashed var(--line)}
+.ph b{display:block;font:700 64px 'Space Grotesk';color:var(--y);line-height:1}
+.ph::after{content:"";position:absolute;left:0;right:0;bottom:0;height:34px;background:linear-gradient(135deg,transparent 49%,var(--b) 50%) 0 0/40px 34px repeat-x;opacity:.15}
+.img{aspect-ratio:4/5;object-fit:cover;width:100%;background:var(--g)}
+/* grids */
+.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--fg)}
+.cat{padding:28px 24px 32px;border-right:1px solid var(--line);text-decoration:none;display:block;transition:background .25s}
+.cat:last-child{border:0}.cat:hover{background:var(--y);color:#101010}.cat:hover p{color:#101010}
+.cat h3{font-size:2rem;margin:14px 0 6px}.cat p{color:var(--mut);margin-bottom:8px}
+@media(max-width:700px){.cats{grid-template-columns:1fr}.cat{border-right:0;border-bottom:1px solid var(--line)}}
+.hd{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:36px;flex-wrap:wrap}
+.hd h2{font-size:clamp(2.2rem,5vw,4rem);max-width:14ch}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:28px 22px}
+.card .meta{display:flex;justify-content:space-between;gap:8px;margin:12px 0 2px;font-size:13px;color:var(--mut)}
+.card h3{font-size:1.2rem;letter-spacing:-.02em;line-height:1.2}
+.price{font-weight:600;margin:4px 0 12px}.price.tbc{color:var(--mut);font-weight:500}
+.card .row{display:flex;gap:8px}.card .row .btn{min-height:42px;padding:0 14px;font-size:14px;flex:1;justify-content:center}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;background:var(--y);color:#101010}
+.soon{background:var(--g);color:var(--mut)}
+/* legacy */
+.leg{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.leg h2{font-size:clamp(2.6rem,6.5vw,5.5rem)}
+.facts{list-style:none;padding:0}.facts li{padding:18px 0;border-bottom:1px solid var(--line);font:500 1.25rem 'Space Grotesk'}
+.facts small{display:block;font:400 13px Inter;color:var(--mut)}
+@media(max-width:840px){.leg{grid-template-columns:1fr}}
+/* collections */
+.cols{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}
+.col{grid-column:span 2;min-height:240px;padding:22px;display:flex;flex-direction:column;justify-content:space-between;background:var(--g);text-decoration:none;position:relative;transition:transform .25s}
+.col:hover{transform:translateY(-4px)}
+.col:nth-child(1){grid-column:span 4;background:var(--b);color:#fff;min-height:340px}
+.col:nth-child(2){grid-column:span 2;background:var(--y);color:#101010}
+.col h3{font-size:clamp(1.6rem,3vw,2.6rem)}
+.col:nth-child(1) h3{font-size:clamp(2.2rem,5vw,4.2rem)}
+@media(max-width:700px){.col,.col:nth-child(n){grid-column:span 6;min-height:180px}}
+.commun{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.commun .ph{aspect-ratio:1}@media(max-width:700px){.commun{grid-template-columns:1fr 1fr}}
+.close{text-align:left}.close h2{font-size:clamp(2.4rem,7vw,6rem);max-width:15ch;margin-bottom:28px}
+/* shop */
+.bar{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 32px}
+.bar input,.bar select,.fld input,.fld textarea{min-height:44px;padding:0 12px;border:1px solid var(--fg);background:var(--bg);color:var(--fg);font:inherit;border-radius:0}
+.bar input{flex:1;min-width:200px}
+label.sr{position:absolute;left:-9999px}
+.empty{padding:60px 20px;text-align:center;border:1px dashed var(--line)}.empty .d{font-size:3rem;color:var(--y)}
+.pagehead{padding:56px 0 24px}.pagehead h1{font-size:clamp(2.6rem,7vw,6rem);max-width:16ch}
+/* history */
+.tl{list-style:none;padding:0;border-left:3px solid var(--y);margin-left:8px}
+.tl li{padding:0 0 28px 28px;position:relative}.tl li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;background:var(--bg);border:3px solid var(--b);border-radius:50%}
+.tl b{font:700 1.3rem 'Space Grotesk'}
+.prose p{max-width:62ch;margin-bottom:16px;font-size:18px}
+.vals{display:flex;flex-wrap:wrap;gap:6px 28px}.vals span{font:700 clamp(2rem,5vw,3.6rem) 'Space Grotesk';letter-spacing:-.03em}.vals span:nth-child(even){color:var(--y)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px}@media(max-width:840px){.two{grid-template-columns:1fr;gap:24px}}
+.note{font-size:13px;color:var(--mut);border-left:3px solid var(--y);padding-left:10px;margin-top:12px}
+/* drawer & modal */
+#ov{position:fixed;inset:0;background:rgba(0,0,0,.5);opacity:0;pointer-events:none;transition:.25s;z-index:40}#ov.on{opacity:1;pointer-events:auto}
+#drawer{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);z-index:50;transform:translateX(100%);transition:transform .3s;display:flex;flex-direction:column;padding:20px;padding-top:calc(20px + env(safe-area-inset-top,0px))}
+#drawer.on{transform:none}
+#drawer .items{flex:1;overflow:auto}
+.ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.ci .ph{aspect-ratio:1;font-size:0}.ci .ph b{font-size:26px}
+.qty{display:inline-flex;border:1px solid var(--fg)}.qty button{width:36px;height:36px;border:0;background:none;color:inherit;font-size:18px;cursor:pointer}.qty span{width:32px;text-align:center;line-height:36px}
+dialog{border:0;padding:0;max-width:880px;width:calc(100% - 24px);background:var(--bg);color:var(--fg)}
+dialog::backdrop{background:rgba(0,0,0,.55)}
+.qv{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:28px}@media(max-width:700px){.qv{grid-template-columns:1fr}}
+.sizes{display:flex;gap:8px;margin:8px 0 16px}.sizes button{min-width:46px;min-height:44px;border:2px solid var(--fg);background:none;color:inherit;font:600 15px Inter;cursor:pointer}.sizes button[aria-pressed=true]{background:var(--y);border-color:var(--y);color:#101010}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,40px);background:var(--fg);color:var(--bg);padding:12px 20px;opacity:0;transition:.3s;z-index:60;font-weight:500}#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{padding:64px 0 32px}.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}@media(max-width:840px){.fg{grid-template-columns:1fr 1fr}}
+footer h4{font:600 14px Inter;margin-bottom:10px;color:var(--y)}footer li{list-style:none;margin:6px 0;font-size:14px}footer ul{padding:0}footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.pend{color:#b5b5ac;font-style:italic}
+.fld{display:grid;gap:6px;margin-bottom:14px}.fld textarea{padding:10px 12px;min-height:110px}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+.dg{display:inline-block;animation:blink 3s infinite}@keyframes blink{50%{opacity:.4}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a href="#main" class="sr" style="position:absolute;left:-9999px" onfocus="this.style.left='8px'">Saltar al contenido</a>
+<nav class="top" aria-label="Principal"><div class="wrap">
+ <a class="logo" href="#inicio" aria-label="π-ter, inicio"><img class="lg-l" src="images/logo-piter-light.png" alt="π-ter" width="52" height="42"><img class="lg-d" src="images/logo-piter-transparent.png" alt="" aria-hidden="true" width="52" height="42"></a>
+ <div class="links" id="links">
+  <a href="#inicio" data-r="inicio">Inicio</a><a href="#tienda" data-r="tienda">Tienda</a><a href="#colecciones" data-r="colecciones">Colecciones</a><a href="#historia" data-r="historia">Nuestra historia</a><a href="#comunidad" data-r="comunidad">Comunidad</a><a href="#contacto" data-r="contacto">Contacto</a>
+ </div>
+ <div class="nav-end">
+  <button class="ib" data-act="search" aria-label="Buscar productos">⌕</button>
+  <button class="ib" data-act="cart" aria-label="Abrir carrito"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="badge" id="count">0</span></button>
+  <button class="ib" id="burger" data-act="menu" aria-label="Menú" aria-expanded="false">☰</button>
+ </div>
+</div></nav>
+<main id="main"></main>
+<footer class="dk"><div class="wrap">
+ <div class="fg">
+  <div><img src="images/logo-piter-transparent.png" alt="π-ter" style="height:84px;width:auto"><p style="color:#b5b5ac;margin-top:12px;max-width:34ch;font-size:14px">Una marca inspirada en la educación, la fe y las personas que dejan huella.</p></div>
+  <div><h4>Navegar</h4><ul><li><a href="#tienda">Tienda</a></li><li><a href="#colecciones">Colecciones</a></li><li><a href="#historia">Nuestra historia</a></li><li><a href="#comunidad">Comunidad</a></li></ul></div>
+  <div><h4>Contacto</h4><ul id="fcontact"></ul></div>
+  <div><h4>Información</h4><ul><li class="pend">Preguntas frecuentes (pendiente)</li><li class="pend">Cambios y devoluciones (pendiente)</li><li class="pend">Aviso de privacidad (pendiente)</li><li class="pend">Redes sociales (pendiente)</li></ul></div>
+ </div>
+ <p class="d" style="font-size:1.4rem;margin-top:48px;letter-spacing:-.02em">π-ter — Más que una marca, una huella.</p>
+</div></footer>
+<div id="ov" data-act="close"></div>
+<aside id="drawer" aria-label="Carrito de compras" aria-hidden="true"></aside>
+<dialog id="qv" aria-label="Vista rápida"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* ===== CONFIGURACIÓN (editar aquí) ===== */
+const CONFIG={brand:'π-ter',whatsapp:'',/* ej. '5219611234567' (código de país + número, sin + ni espacios) */email:'',currency:'MXN',social:{instagram:'',facebook:'',tiktok:''},
+ payment:'Por confirmar con el vendedor',delivery:'Por confirmar con el vendedor'};
+/* ===== PRODUCTOS (editar aquí). price:null = "Precio por confirmar" y no se puede comprar. stock:null = sin confirmar ===== */
+const PRODUCTS=[
+ {id:'faith-001',name:'“Si tú me llamas, yo voy”',slug:'si-tu-me-llamas-yo-voy',desc:'Playera de la colección Faith inspirada en Mateo 14:29 y en Pedro caminando sobre el agua. Estética cómic, urbana y contemporánea.',category:'Playeras',collection:'π-ter Faith',price:null,images:['images/playera-faith-1.jpg'],sizes:['S','M','L','XL'],stock:null,status:'por-confirmar',featured:true},
+ {id:'acc-001',name:'Llavero π-ter',slug:'llavero-pi-ter',desc:'Llavero coleccionable de la marca. Descripción y materiales por confirmar.',category:'Llaveros',collection:'π-ter Accessories',price:null,images:['images/llavero-1.jpg'],sizes:[],stock:null,status:'por-confirmar',featured:true},
+ {id:'acc-002',name:'Stickers π-ter',slug:'stickers-pi-ter',desc:'Stickers de la marca. Diseños y medidas por confirmar.',category:'Stickers',collection:'π-ter Accessories',price:null,images:['images/stickers-1.jpg'],sizes:[],stock:null,status:'por-confirmar',featured:true}
+];
+const COLLECTIONS=[
+ {n:'π-ter Faith',d:'Cristocéntrica, inspirada en historias bíblicas y en la vida del discípulo Pedro.',live:true},
+ {n:'π-ter Accessories',d:'Llaveros, stickers y futuros accesorios coleccionables.',live:true},
+ {n:'π-ter Fan Edition',d:'Fútbol, humor y la personalidad del profesor. Requiere permisos de marcas deportivas.',live:false},
+ {n:'π-ter 3.1416',d:'Matemáticas, humor académico, fórmulas e identidad estudiantil.',live:false},
+ {n:'π-ter Essentials',d:'Minimalismo con el logotipo oficial.',live:false}
+];
+const CATS=[['Playeras','Historias que se visten.'],['Llaveros','Para llevar tu huella contigo.'],['Stickers','Detalles que pegan.']];
+
+/* ===== utilidades ===== */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const money=n=>new Intl.NumberFormat('es-MX',{style:'currency',currency:CONFIG.currency}).format(n);
+const hasPrice=p=>typeof p.price==='number';
+const avail=p=>p.status==='agotado'?'Agotado':p.stock===null?'Disponibilidad por confirmar':p.stock>0?'Disponible':'Agotado';
+let cart=[];try{cart=JSON.parse(localStorage.getItem('piter-cart')||'[]')}catch(e){}
+const save=()=>{try{localStorage.setItem('piter-cart',JSON.stringify(cart))}catch(e){}$('#count').textContent=cart.reduce((a,i)=>a+i.q,0);};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove('on'),2600)};
+const ph=(p,t='Imagen pendiente')=>`<div class="ph" role="img" aria-label="${t}: ${p}"><div><b>π</b>${t}<br>${p}</div></div>`;
+const pic=(p,i=0)=>p.images[i]?`<img class="img" src="${p.images[i]}" alt="${p.name}, ${p.collection}" loading="lazy" onerror="this.outerHTML=window.phHTML('${p.slug}')">`:ph(p.slug);
+window.phHTML=s=>ph(s);
+const pcard=p=>`<article class="card rv"><a href="#" data-act="qv" data-id="${p.id}" aria-label="Vista rápida de ${p.name}" style="text-decoration:none">${pic(p)}</a>
+<div class="meta"><span>${p.collection}</span><span>${avail(p)}</span></div><h3>${p.name}</h3>
+<p class="price ${hasPrice(p)?'':'tbc'}">${hasPrice(p)?money(p.price):'Precio por confirmar'}</p>
+<div class="row"><button class="btn y" data-act="${p.sizes.length?'qv':'add'}" data-id="${p.id}" ${hasPrice(p)&&p.status!=='agotado'?'':'disabled'}>${hasPrice(p)?'Comprar':'Sin precio aún'}</button><button class="btn o" data-act="qv" data-id="${p.id}">Vista rápida</button></div></article>`;
+const pi='3.14159265358979';
+
+/* ===== páginas ===== */
+const pages={
+inicio:()=>`
+<section class="hero"><div class="pi-big" aria-hidden="true">π</div><div class="wrap"><div class="grid"><div>
+ <h1><span>Hay</span><span class="ind">enseñanzas</span><span>que no tienen fin.</span></h1>
+ <p class="lead">Una marca inspirada en la educación, la fe y las personas que dejan huella.</p>
+ <a class="btn y" href="#tienda">Explorar colección</a> <a class="btn o" href="#historia">Conoce nuestra historia</a></div>
+ <div>${pic(PRODUCTS[0])}</div></div>
+ <div class="digits" aria-hidden="true">${[...pi].map((c,i)=>`<span class="dg" style="animation-delay:${i*.2}s">${c}</span>`).join('')} …</div></div></section>
+<section class="sec" style="padding-top:20px"><div class="wrap"><div class="cats">${CATS.map(c=>`<a class="cat rv" href="#tienda?cat=${c[0]}"><div class="d" style="font-size:3rem;color:var(--b)">π</div><h3>${c[0]}</h3><p>${c[1]}</p><span>Ver catálogo</span></a>`).join('')}</div></div></section>
+<section class="sec" style="padding-top:20px"><div class="wrap"><div class="hd"><h2>Lo más nuevo</h2><a class="btn o" href="#tienda">Ver toda la tienda</a></div><div class="pg">${PRODUCTS.filter(p=>p.featured).map(pcard).join('')}</div></div></section>
+<section class="sec dk"><div class="wrap leg"><div class="rv"><h2>Más de tres décadas dejando <span style="color:var(--y)">huella.</span></h2><p style="margin:24px 0;color:var(--mut);max-width:44ch">Una vida dedicada a la enseñanza y una comunidad que lo aprecia.</p><a class="btn y" href="#historia">Nuestra historia</a></div>
+ <ul class="facts rv"><li>Más de 35 años de trayectoria educativa<small>Dato pendiente de confirmación exacta</small></li><li>Una vida dedicada a la enseñanza</li><li>Una comunidad que inspira</li><li>Un emprendimiento nacido de la admiración de un alumno</li></ul></div></section>
+<section class="sec"><div class="wrap"><div class="hd"><h2>Colecciones</h2><a class="btn o" href="#colecciones">Ver todas</a></div><div class="cols">${COLLECTIONS.slice(0,3).map(colHTML).join('')}</div></div></section>
+<section class="sec" style="background:var(--g)"><div class="wrap"><div class="hd"><h2>Nuestra comunidad</h2></div>${commHTML()}</div></section>
+<section class="sec dk"><div class="wrap close"><h2 class="rv">No solo llevas una playera. Llevas una historia.</h2><a class="btn y" href="#historia">Descubre π-ter</a></div></section>`,
+
+tienda:()=>`<div class="wrap"><div class="pagehead"><h1>Tienda</h1></div>
+<div class="bar" role="search"><label class="sr" for="q">Buscar por nombre</label><input id="q" type="search" placeholder="Buscar por nombre">
+<label class="sr" for="fc">Categoría</label><select id="fc"><option value="">Todas las categorías</option>${CATS.map(c=>`<option>${c[0]}</option>`).join('')}</select>
+<label class="sr" for="fo">Colección</label><select id="fo"><option value="">Todas las colecciones</option>${COLLECTIONS.filter(c=>c.live).map(c=>`<option>${c.n}</option>`).join('')}</select>
+<label class="sr" for="fs">Talla</label><select id="fs"><option value="">Todas las tallas</option><option>S</option><option>M</option><option>L</option><option>XL</option></select>
+<label class="sr" for="so">Ordenar</label><select id="so"><option value="n">Nombre A–Z</option><option value="a">Precio: menor a mayor</option><option value="d">Precio: mayor a menor</option></select></div>
+<div id="res" class="pg" style="padding-bottom:80px" aria-live="polite"></div></div>`,
+
+colecciones:()=>`<div class="wrap"><div class="pagehead"><h1>Colecciones</h1></div><div class="cols" style="padding-bottom:80px">${COLLECTIONS.map(colHTML).join('')}</div></div>`,
+
+historia:()=>`<div class="wrap"><div class="pagehead"><h1>Una historia que sigue dejando huella.</h1><p class="d" style="font-size:1.4rem;letter-spacing:-.01em;margin-top:20px;color:var(--mut);font-weight:500;max-width:30ch">Detrás de π-ter hay una vida dedicada a enseñar, inspirar y servir.</p></div></div>
+<section class="sec" style="padding-top:30px"><div class="wrap two"><div class="prose rv">
+<p>En 1990, con apenas 22 años, el profesor Pedro inició su trayectoria educativa en el Colegio José María Pino Suárez, comenzando una historia de más de tres décadas de servicio a la educación.</p>
+<p>Realizó sus estudios en la Universidad de Montemorelos, donde cursó la Licenciatura en Ciencias de la Educación, con especialidad en Física y Matemáticas.</p>
+<p>A lo largo de su trayectoria ha sido director, subdirector y docente.</p>
+<p>Más allá de los números, las fórmulas y las aulas, su historia está marcada por la vocación, la fe y el cariño de una comunidad que lo aprecia.</p>
+<p>Comparte su vida con su esposa, Hilda Lorena Cruz Priego, y su hijo, Pedro Lara Cruz. Entre sus habilidades fuera del aula destaca la elaboración de pan integral, una faceta que nos permite conocer al ser humano detrás del profesor.</p>
+<p class="note">Los nombres familiares y las fotografías se publicarán únicamente con su autorización.</p></div>
+<div>${ph('fotografía del profesor (con autorización)','Foto pendiente')}</div></div></section>
+<section class="sec" style="background:var(--g)"><div class="wrap two"><h2 class="d" style="font-size:clamp(2.2rem,5vw,4rem)">Línea del tiempo</h2>
+<ol class="tl rv"><li><b>1990</b><br>Inicio de su trayectoria educativa a los 22 años.</li><li><b>Formación profesional</b><br>Universidad de Montemorelos.</li><li><b>Trayectoria</b><br>Docencia, dirección y subdirección.</li><li><b>Más de tres décadas</b><br>De servicio educativo.</li><li><b>Nace π-ter</b><br>Un emprendimiento que crece con su comunidad.</li><li><b>Presente</b><br>Una historia que continúa.</li></ol></div></section>
+<section class="sec"><div class="wrap"><h2 class="d" style="font-size:clamp(2.2rem,5vw,4rem);margin-bottom:28px">El nacimiento de π-ter</h2><div class="prose rv">
+<p>Todo comenzó con la iniciativa de un alumno que encontró en la imagen y personalidad de su profesor una oportunidad para crear algo diferente.</p>
+<p>Lo que inició con playeras se convirtió en una expresión de cariño, identidad y admiración, con buena aceptación entre la comunidad e incorporando llaveros y stickers.</p>
+<p>Así nace π-ter: una marca inspirada en un profesor, impulsada por la creatividad de un alumno y fortalecida por una comunidad.</p>
+<p>Hoy queremos seguir creando productos que cuenten historias, transmitan valores y nos recuerden que las mejores enseñanzas van más allá del salón de clases.</p></div>
+<p class="d" style="font-size:clamp(1.8rem,4vw,3rem);margin-top:20px">Porque hay enseñanzas que no tienen fin.</p></div></section>
+<section class="sec dk"><div class="wrap"><div class="two" style="margin-bottom:56px"><div><h3 style="font-size:2rem;margin-bottom:10px;color:var(--y)">Misión</h3><p>Crear productos originales que inspiren, transmitan valores y fortalezcan los lazos de comunidad, celebrando el legado de la educación, la fe en Jesús y el impacto positivo de quienes enseñan con vocación.</p></div>
+<div><h3 style="font-size:2rem;margin-bottom:10px;color:var(--y)">Visión</h3><p>Consolidarnos como una marca creativa y juvenil, reconocida por transformar historias que inspiran en productos con identidad, significado y propósito.</p></div></div>
+<div class="vals" role="list">${['Vocación','Fe','Comunidad','Creatividad','Gratitud','Perseverancia'].map(v=>`<span role="listitem">${v}</span>`).join('')}</div></div></section>`,
+
+comunidad:()=>`<div class="wrap"><div class="pagehead"><h1>Comunidad</h1><p style="margin-top:16px;color:var(--mut);max-width:50ch">Alumnos, familias y amigos llevando π-ter. Muy pronto compartiremos aquí sus fotografías reales.</p></div>${commHTML()}<div style="height:80px"></div></div>`,
+
+contacto:()=>`<div class="wrap"><div class="pagehead"><h1>Contacto</h1></div><div class="two" style="padding-bottom:80px"><div class="prose"><p>¿Quieres hacer un pedido o tienes dudas? Escríbenos y confirmamos disponibilidad, pago y entrega.</p>
+${CONFIG.whatsapp?`<p><a class="btn y" href="https://wa.me/${CONFIG.whatsapp}" target="_blank" rel="noopener">Escribir por WhatsApp</a></p>`:`<p class="note">WhatsApp: configuración pendiente.</p>`}
+<p class="note">Correo: ${CONFIG.email||'configuración pendiente'}</p></div>
+<div class="empty" style="text-align:left"><p class="d" style="font-size:1.6rem">Formulario de contacto</p><p style="color:var(--mut);margin-top:8px">Se activará cuando se configure un servicio de correo o Supabase. Mientras tanto, usa WhatsApp.</p></div></div></div>`
+};
+function colHTML(c){return `<a class="col rv" href="${c.live?'#tienda?col='+encodeURIComponent(c.n):'#colecciones'}" ${c.live?'':'aria-disabled="true"'}><span class="tag ${c.live?'':'soon'}" style="align-self:flex-start">${c.live?'Disponible':'Próximamente'}</span><div><h3>${c.n}</h3><p style="margin-top:8px;max-width:40ch;opacity:.85">${c.d}</p></div></a>`}
+function commHTML(){return `<div class="commun">${[1,2,3,4].map(i=>ph('foto de la comunidad','Foto pendiente')).join('')}</div>`}
+
+/* ===== tienda: filtros ===== */
+function initShop(){
+ const q=new URLSearchParams((location.hash.split('?')[1])||'');
+ if(q.get('cat'))$('#fc').value=q.get('cat');if(q.get('col'))$('#fo').value=q.get('col');if(q.get('q'))$('#q').value=q.get('q');
+ const run=()=>{const s=$('#q').value.trim().toLowerCase(),c=$('#fc').value,o=$('#fo').value,z=$('#fs').value,so=$('#so').value;
+  let l=PRODUCTS.filter(p=>(!s||p.name.toLowerCase().includes(s))&&(!c||p.category===c)&&(!o||p.collection===o)&&(!z||p.sizes.includes(z)));
+  l.sort((a,b)=>so==='n'?a.name.localeCompare(b.name):(so==='a'?1:-1)*((a.price??1e9)-(b.price??1e9)));
+  $('#res').innerHTML=l.length?l.map(pcard).join(''):`<div class="empty" style="grid-column:1/-1"><div class="d">π</div><p>No encontramos productos con esos filtros.</p><p><button class="btn o" id="clr" style="margin-top:12px">Limpiar filtros</button></p></div>`;
+  $$('.rv',$('#res')).forEach(e=>e.classList.add('in'));const cl=$('#clr');if(cl)cl.onclick=()=>{['q','fc','fo','fs'].forEach(i=>$('#'+i).value='');run()}};
+ ['q','fc','fo','fs','so'].forEach(i=>$('#'+i).addEventListener('input',run));run();
+}
+/* ===== vista rápida ===== */
+let sel={};
+function openQV(id){const p=PRODUCTS.find(x=>x.id===id);sel={id,size:p.sizes[0]||'',q:1};const d=$('#qv');
+ d.innerHTML=`<div class="qv"><div>${pic(p)}</div><div><button class="ib" data-act="closeqv" style="float:right" aria-label="Cerrar">✕</button><span class="tag">${p.collection}</span><h2 class="d" style="font-size:2rem;margin:12px 0">${p.name}</h2>
+ <p class="price ${hasPrice(p)?'':'tbc'}">${hasPrice(p)?money(p.price):'Precio por confirmar'}</p><p style="margin-bottom:14px">${p.desc}</p><p style="font-size:14px;color:var(--mut)">${avail(p)}</p>
+ ${p.sizes.length?`<p style="margin-top:14px;font-weight:600">Talla</p><div class="sizes" role="group" aria-label="Talla">${p.sizes.map((s,i)=>`<button data-act="size" data-s="${s}" aria-pressed="${i===0}">${s}</button>`).join('')}</div><details style="margin-bottom:14px;font-size:14px"><summary>Guía de tallas</summary><p style="margin-top:6px;color:var(--mut)">Medidas por confirmar.</p></details>`:''}
+ <div style="display:flex;gap:12px;align-items:center"><div class="qty"><button data-act="qm" aria-label="Menos">−</button><span id="qn">1</span><button data-act="qp" aria-label="Más">+</button></div>
+ <button class="btn y" data-act="addqv" ${hasPrice(p)&&p.status!=='agotado'?'':'disabled'}>${hasPrice(p)?'Agregar al carrito':'Precio por confirmar'}</button></div>
+ <p style="margin-top:22px;font-weight:600">También te puede gustar</p><p style="font-size:14px;color:var(--mut)">${PRODUCTS.filter(x=>x.id!==id).map(x=>x.name).join(' · ')||'Próximamente'}</p></div></div>`;
+ d.showModal();}
+function addCart(id,size,q){const k=id+'|'+size,i=cart.find(x=>x.k===k);i?i.q+=q:cart.push({k,id,size,q});save();toast('¡Listo! Agregado a tu carrito.');}
+/* ===== carrito ===== */
+function renderCart(){const d=$('#drawer');let tot=0;
+ const rows=cart.map((i,ix)=>{const p=PRODUCTS.find(x=>x.id===i.id);if(!p||!hasPrice(p))return'';tot+=p.price*i.q;
+  return `<div class="ci">${ph('','')}<div><b>${p.name}</b><br><small style="color:var(--mut)">${i.size?'Talla '+i.size+' · ':''}${money(p.price)}</small><br><div class="qty" style="margin-top:6px"><button data-act="cm" data-i="${ix}" aria-label="Menos">−</button><span>${i.q}</span><button data-act="cp" data-i="${ix}" aria-label="Más">+</button></div></div><div style="text-align:right"><b>${money(p.price*i.q)}</b><br><button class="ib" data-act="rm" data-i="${ix}" aria-label="Eliminar ${p.name}" style="min-height:36px">🗑</button></div></div>`}).join('');
+ d.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center"><h2 class="d" style="font-size:1.8rem">Tu carrito</h2><button class="ib" data-act="close" aria-label="Cerrar carrito">✕</button></div>
+ <div class="items">${rows||`<div class="empty" style="margin-top:20px"><div class="d">π</div><p>Tu carrito está vacío.</p><p style="color:var(--mut);margin-top:6px">Cuando haya productos con precio confirmado, aparecerán aquí.</p><p style="margin-top:14px"><a class="btn y" href="#tienda" data-act="close">Ir a la tienda</a></p></div>`}</div>
+ ${rows?`<div style="border-top:2px solid var(--fg);padding-top:14px"><p style="display:flex;justify-content:space-between;font-size:1.2rem"><b>Total</b><b>${money(tot)}</b></p>
+ ${CONFIG.whatsapp?`<a class="btn y" style="width:100%;justify-content:center;margin-top:12px" target="_blank" rel="noopener" href="${waLink(tot)}">Finalizar pedido por WhatsApp</a>`:`<button class="btn" disabled style="width:100%;justify-content:center;margin-top:12px">WhatsApp: configuración pendiente</button>`}
+ <p class="note">Tu pedido se confirma manualmente: disponibilidad, pago y entrega.</p></div>`:''}`;}
+function waLink(tot){let m='¡Hola, equipo π-ter!\n\nMe gustaría realizar el siguiente pedido:\n';
+ cart.forEach(i=>{const p=PRODUCTS.find(x=>x.id===i.id);if(!p||!hasPrice(p))return;m+=`\nProducto: ${p.name}\nTalla: ${i.size||'N/A'}\nCantidad: ${i.q}\nSubtotal: ${money(p.price*i.q)}\n`});
+ m+=`\nTotal del pedido: ${money(tot)}\n\nQuedo pendiente para confirmar disponibilidad, método de pago y entrega.`;return `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(m)}`}
+function drawer(on){renderCart();$('#drawer').classList.toggle('on',on);$('#ov').classList.toggle('on',on);$('#drawer').setAttribute('aria-hidden',!on);if(on)$('#drawer button').focus()}
+
+/* ===== eventos ===== */
+document.addEventListener('click',e=>{const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act;
+ if(a==='qv'){e.preventDefault();openQV(t.dataset.id)}
+ else if(a==='add'){addCart(t.dataset.id,'',1)}
+ else if(a==='cart')drawer(true);else if(a==='close')drawer(false);
+ else if(a==='menu'){const o=$('#links').classList.toggle('open');t.setAttribute('aria-expanded',o)}
+ else if(a==='search'){location.hash='#tienda';setTimeout(()=>{const q=$('#q');q&&q.focus()},60)}
+ else if(a==='closeqv')$('#qv').close();
+ else if(a==='size'){sel.size=t.dataset.s;$$('.sizes button').forEach(b=>b.setAttribute('aria-pressed',b===t))}
+ else if(a==='qm'){sel.q=Math.max(1,sel.q-1);$('#qn').textContent=sel.q}else if(a==='qp'){sel.q++;$('#qn').textContent=sel.q}
+ else if(a==='addqv'){addCart(sel.id,sel.size,sel.q);$('#qv').close()}
+ else if(a==='cm'){const i=cart[t.dataset.i];i.q--;if(i.q<1)cart.splice(t.dataset.i,1);save();renderCart()}
+ else if(a==='cp'){cart[t.dataset.i].q++;save();renderCart()}
+ else if(a==='rm'){cart.splice(t.dataset.i,1);save();renderCart()}});
+$('#qv').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')drawer(false)});
+$('#fcontact').innerHTML=(CONFIG.whatsapp?`<li><a href="https://wa.me/${CONFIG.whatsapp}">WhatsApp</a></li>`:'<li class="pend">WhatsApp (pendiente)</li>')+`<li class="${CONFIG.email?'':'pend'}">${CONFIG.email||'Correo (pendiente)'}</li>`;
+
+/* ===== router ===== */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+function route(){const r=(location.hash.slice(1).split('?')[0])||'inicio',pg=pages[r]?r:'inicio';
+ const T={inicio:'π-ter | Playeras, llaveros y accesorios con identidad.',tienda:'Tienda | π-ter',colecciones:'Colecciones | π-ter',historia:'Nuestra historia | π-ter',comunidad:'Comunidad | π-ter',contacto:'Contacto | π-ter'};
+ document.title=T[pg];const m=$('#main');m.innerHTML=pages[pg]();
+ $$('.links a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.r===pg));$('#links').classList.remove('open');$('#burger').setAttribute('aria-expanded','false');
+ if(pg==='tienda')initShop();$$('.rv',m).forEach(e=>io.observe(e));
+ if(!location.hash.includes('?'))window.scrollTo(0,0);}
+addEventListener('hashchange',route);save();route();
+</script>
+</body>
+</html>
